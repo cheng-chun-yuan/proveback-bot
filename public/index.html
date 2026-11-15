@@ -194,7 +194,7 @@ code{font-size:13px;background:#eee9de;border-radius:4px;padding:2px 6px}
   };
 
   loadWs().catch((e) => toast("Failed to load: " + e.message));
-  loadMeeting(); setInterval(loadMeeting, 3000);
+  loadMeeting(); setInterval(() => { if (!document.hidden) loadMeeting(); }, 5000);
 })();
 </script>
 </body>

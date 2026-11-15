@@ -111,7 +111,7 @@ img:not([src]){visibility:hidden}
       document.getElementById("foot").textContent = bad ? `${bad} could not be verified` : "";
     } catch (e) { document.getElementById("foot").textContent = "Connection lost, retrying…"; }
   }
-  tick(); setInterval(tick, 1500);
+  tick(); setInterval(tick, 3000);
 })();
 </script>
 </body>
