@@ -33,7 +33,7 @@ The console (workspace policy, member passport binding status, meeting creation)
 
 | Variable | Description |
 |---|---|
-| `BLOB_READ_WRITE_TOKEN` | Vercel Blob (created automatically when a Blob store is connected). Without it, state is kept in memory, which is only suitable for local testing |
+| `KV_REST_API_URL`, `KV_REST_API_TOKEN` | Upstash Redis REST credentials (set automatically when the Upstash integration from the Vercel Marketplace is connected; `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` also work). Without them, state is kept in memory, which is only suitable for local testing |
 | `RECALL_API_KEY` | Recall.ai API key (required to send the bot) |
 | `RECALL_REGION` | Recall region, defaults to `us-east-1` |
 | `SELF_MOCK` | Defaults to `true`: accepts mock passports from the Self App; set to `false` for real passports |
